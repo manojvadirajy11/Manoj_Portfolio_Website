@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manoj Vadiraj Y - Portfolio, Resume &amp; Bio-data</title>
+  <meta name="description" content="Personal portfolio, digital resume, and formal bio-data website for Manoj Vadiraj Y, Computer Science student at Bangalore Institute of Technology.">
+  <meta property="og:title" content="Manoj Vadiraj Y - Portfolio, Resume &amp; Bio-data">
+  <meta property="og:description" content="Personal portfolio, digital resume, and formal bio-data website for Manoj Vadiraj Y, Computer Science student at Bangalore Institute of Technology.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- Global Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">Manoj Vadiraj Y</a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="site-nav" aria-expanded="false">
+        Menu
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="biodata.html" class="nav-link">Bio-data</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-dropdown-btn" aria-expanded="false" aria-haspopup="true">
+              Portfolio <span class="nav-caret" aria-hidden="true">&#9662;</span>
+            </button>
+            <ul class="nav-dropdown-menu">
+              <li><a href="skills.html" class="nav-link">Skills</a></li>
+              <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+              <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+              <li><a href="clubs.html" class="nav-link">Clubs &amp; Activities</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="resume.html" class="btn btn-header">View Resume</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-subtitle">Computer Science Student | Tech Enthusiast | AI/ML Explorer</p>
+          <h1 id="hero-heading">Manoj Vadiraj Y</h1>
+          <p class="hero-lead">
+            Computer Science student at Bangalore Institute of Technology, interested in building technology-driven solutions and exploring Artificial Intelligence, Machine Learning, and Full Stack Development.
+          </p>
+
+          <div class="hero-actions">
+            <a href="resume.html" class="btn btn-primary">View Resume</a>
+            <a href="biodata.html" class="btn btn-secondary">View Bio-data</a>
+            <a href="projects.html" class="btn btn-secondary">Explore Projects</a>
+          </div>
+
+          <div class="hero-meta">
+            <span>Bangalore, India</span>
+            <span class="meta-sep" aria-hidden="true">&middot;</span>
+            <a href="mailto:manojvadirajy@gmail.com">manojvadirajy@gmail.com</a>
+            <span class="meta-sep" aria-hidden="true">&middot;</span>
+            <a href="tel:+917619591328" class="tabular-nums">+91-7619591328</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <figure class="profile-frame">
+            <img src="../images/Manoj%20Photo.jpg" alt="Portrait of Manoj Vadiraj Y" class="profile-image" width="360" height="420">
+            <figcaption class="profile-caption">
+              <strong>Manoj Vadiraj Y</strong>
+              B.E. Computer Science &middot; BIT Bangalore
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Achievement Highlights Strip -->
+    <section class="highlights-strip" aria-label="Education and Achievement Highlights">
+      <div class="container highlights-grid">
+        <div class="highlight-item">
+          <span class="highlight-label">Institution</span>
+          <p class="highlight-value">Bangalore Institute of Technology</p>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-label">Academic Record</span>
+          <p class="highlight-value tabular-nums">B.E. CS &middot; CGPA: 9.71</p>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-label">Ideaverse 2K25</span>
+          <p class="highlight-value">1st Prize &ndash; LinkedIn Automator</p>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-label">IoT Innovation</span>
+          <p class="highlight-value">3rd Prize &ndash; Morse Code Translator</p>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-label">Technical Clubs</span>
+          <p class="highlight-value">BIT Robolution &amp; OSCode Club</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Introduction</span>
+            <h2 id="about-heading">About Me</h2>
+          </div>
+          <a href="about.html" class="text-action-btn">Read Full About Page &rarr;</a>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-prose">
+            <h3>Academic Background &amp; Technical Focus</h3>
+            <p>
+              I am a Computer Science student at Bangalore Institute of Technology, interested in building technology-driven solutions and exploring the fields of Artificial Intelligence, Machine Learning, and Full Stack Development.
+            </p>
+            <p>
+              I enjoy solving problems on competitive programming platforms, participating in hackathons, working on collaborative projects, and continuously learning new technologies.
+            </p>
+            <p>
+              Outside coursework, I contribute as a Technical Core Member at both the BIT Robolution Club and the OSCode Club, engaging in event coordination, website development, and technical content writing.
+            </p>
+          </article>
+
+          <aside class="info-panel" aria-label="Quick Profile Overview">
+            <h4>Profile Summary</h4>
+            <ul class="key-value-list">
+              <li>
+                <span class="kv-label">Full Name</span>
+                <span class="kv-val">Manoj Vadiraj Y</span>
+              </li>
+              <li>
+                <span class="kv-label">Degree</span>
+                <span class="kv-val">B.E. Computer Science</span>
+              </li>
+              <li>
+                <span class="kv-label">Duration</span>
+                <span class="kv-val tabular-nums">Sep 2024 &ndash; Present</span>
+              </li>
+              <li>
+                <span class="kv-label">CGPA</span>
+                <span class="kv-val tabular-nums">9.71</span>
+              </li>
+              <li>
+                <span class="kv-label">LinkedIn</span>
+                <span class="kv-val">Manoj Vadiraj Y</span>
+              </li>
+              <li>
+                <span class="kv-label">GitHub</span>
+                <span class="kv-val mono-text"><a href="https://github.com/manojvadirajy11" target="_blank" rel="noopener noreferrer">manojvadirajy11</a></span>
+              </li>
+            </ul>
+            <h5>Direct Contact</h5>
+            <p class="tabular-nums">
+              <a href="mailto:manojvadirajy@gmail.com">manojvadirajy@gmail.com</a>
+              <button type="button" class="text-action-btn copy-btn" data-copy="manojvadirajy@gmail.com">(Copy)</button>
+              <span class="copy-feedback" role="status" aria-live="polite">Copied</span>
+            </p>
+            <h6>Location</h6>
+            <p>Bangalore, India &middot; <a href="contact.html">Contact Page &rarr;</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Featured Work</span>
+            <h2 id="projects-heading">Featured Projects &amp; Hackathons</h2>
+            <p style="margin-top: 6px; margin-bottom: 0;">
+              Showcasing key projects across Automation, IoT, AI/ML, Financial Technology, and Real Estate &middot; <a href="projects.html"><strong>View All 7 Projects &rarr;</strong></a>
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter featured projects">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="ai">AI/ML</button>
+            <button type="button" class="filter-btn" data-filter="web">Web Development</button>
+            <button type="button" class="filter-btn" data-filter="iot">IoT</button>
+            <button type="button" class="filter-btn" data-filter="automation">Automation</button>
+            <button type="button" class="filter-btn" data-filter="fintech">Financial Technology</button>
+            <button type="button" class="filter-btn" data-filter="realestate">Real Estate</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-categories="automation hackathon">
+            <div>
+              <p class="project-meta">1st Prize &middot; Ideaverse 2K25 &middot; Python &amp; Selenium</p>
+              <h3 class="project-title">LinkedIn Automator &ndash; Ideaverse 2K25</h3>
+              <p class="project-desc">
+                Automated LinkedIn tasks to improve networking and job-search efficiency using Python and Selenium.
+              </p>
+              <div class="project-extra">
+                <p><strong>Technologies:</strong> Python, Selenium &middot; <strong>Category:</strong> Automation</p>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="text-action-btn toggle-details-btn" aria-expanded="false">Show Details</button>
+              <a href="projects.html">All Projects &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-categories="iot hackathon">
+            <div>
+              <p class="project-meta">3rd Prize &middot; IoT &middot; Arduino &amp; Sensors</p>
+              <h3 class="project-title">Morse Code Translator Using IoT</h3>
+              <p class="project-desc">
+                Developed a real-time Morse Code encoder using Arduino and sensors for communication in restricted environments.
+              </p>
+              <div class="project-extra">
+                <p><strong>Technologies:</strong> Arduino, Sensors &middot; <strong>Category:</strong> IoT</p>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="text-action-btn toggle-details-btn" aria-expanded="false">Show Details</button>
+              <a href="projects.html">All Projects &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-categories="ai web">
+            <div>
+              <p class="project-meta">AI/ML &middot; Web Platform</p>
+              <h3 class="project-title">Prometheum Opus</h3>
+              <p class="project-desc">
+                An AI-powered social media intelligence platform that helps creators analyze content performance, manage publishing and improve growth through data-driven insights.
+              </p>
+              <div class="project-extra">
+                <p><strong>Focus:</strong> AI-powered creator analytics, publishing workflows, and growth insights.</p>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="text-action-btn toggle-details-btn" aria-expanded="false">Show Details</button>
+              <a href="projects.html">All Projects &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-categories="ai">
+            <div>
+              <p class="project-meta">AI/ML &middot; Applied Solutions</p>
+              <h3 class="project-title">AI for Defense &amp; Rural Development</h3>
+              <p class="project-desc">
+                AI-driven solutions focused on defense analytics and empowering rural workforce through job-matching and healthcare systems.
+              </p>
+              <div class="project-extra">
+                <p><strong>Focus:</strong> Defense analytics, rural workforce job-matching, and healthcare support systems.</p>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="text-action-btn toggle-details-btn" aria-expanded="false">Show Details</button>
+              <a href="projects.html">All 7 Projects &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-categories="fintech ai">
+            <div>
+              <p class="project-meta">Financial Technology &middot; AI/ML &middot; India Equity Research</p>
+              <h3 class="project-title">MarketLens AI</h3>
+              <p class="project-desc">
+                An independent India-first stock-market research and decision-support platform focused on NSE/BSE company research, analytics, and evidence-backed insights.
+              </p>
+              <div class="project-extra">
+                <p><strong>Scope:</strong> Company comparison, Watchlist Intelligence Radar, contextual alerts, portfolio insights, and structured market research.</p>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="text-action-btn toggle-details-btn" aria-expanded="false">Show Details</button>
+              <a href="projects.html">All 7 Projects &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-categories="realestate web">
+            <div>
+              <p class="project-meta">Real Estate &middot; Web Development &middot; In Development</p>
+              <h3 class="project-title">Property Comparison Website</h3>
+              <p class="project-desc">
+                A web-based property comparison platform being developed to organize property information and help users evaluate and compare options easily.
+              </p>
+              <div class="project-extra">
+                <p><strong>Status:</strong> In Development &middot; Focus on structured property info and user-friendly side-by-side evaluation.</p>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="text-action-btn toggle-details-btn" aria-expanded="false">Show Details</button>
+              <a href="projects.html">All 7 Projects &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-filter-msg" id="empty-filter-msg">No projects match this category.</p>
+      </div>
+    </section>
+
+    <!-- Technical Interests & Site Directory Section -->
+    <section class="section" id="interests" aria-labelledby="interests-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Explore Portfolio</span>
+            <h2 id="interests-heading">Technical Interests &amp; Sections</h2>
+          </div>
+          <a href="skills.html" class="text-action-btn">View All Technical Skills &rarr;</a>
+        </div>
+
+        <div class="interests-grid">
+          <article class="interest-card">
+            <h3>Competitive Programming &amp; AI</h3>
+            <p>Practicing algorithmic problem-solving alongside exploring Artificial Intelligence, Machine Learning, Deep Learning, and Full Stack Development.</p>
+            <ol class="interest-list">
+              <li>LeetCode</li>
+              <li>HackerRank</li>
+              <li>GeeksforGeeks</li>
+            </ol>
+          </article>
+
+          <article class="interest-card">
+            <h3>Technology Content Writing</h3>
+            <p>Writing about modern engineering topics and simplifying complex technical concepts.</p>
+            <ul class="interest-list">
+              <li>Emerging Technologies</li>
+              <li>AI Ethics</li>
+              <li>Quantum Computing</li>
+              <li>Simplifying Technical Concepts</li>
+            </ul>
+          </article>
+
+          <article class="interest-card">
+            <h3>Quick Page Directory</h3>
+            <p>Navigate directly to dedicated sections of this portfolio:</p>
+            <ul class="interest-list">
+              <li><a href="skills.html">Technical Skills Matrix</a></li>
+              <li><a href="achievements.html">Hackathons &amp; Achievements</a></li>
+              <li><a href="certifications.html">Udemy Certifications</a></li>
+              <li><a href="clubs.html">Clubs &amp; Activities</a></li>
+              <li><a href="contact.html">Contact Information</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Manoj Vadiraj Y</h3>
+          <p>Computer Science student at Bangalore Institute of Technology exploring Artificial Intelligence, Machine Learning, and Full Stack Development.</p>
+        </div>
+
+        <div>
+          <h4>Overview</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="biodata.html">Bio-data</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Portfolio</h4>
+          <ul class="footer-links">
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+            <li><a href="clubs.html">Clubs &amp; Activities</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:manojvadirajy@gmail.com">manojvadirajy@gmail.com</a></li>
+            <li><a href="tel:+917619591328">+91-7619591328</a></li>
+            <li>LinkedIn: Manoj Vadiraj Y</li>
+            <li>GitHub: <a href="https://github.com/manojvadirajy11" target="_blank" rel="noopener noreferrer">manojvadirajy11</a></li>
+            <li>Bangalore, India</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Manoj Vadiraj Y. All rights reserved.</p>
+        <p>Bangalore Institute of Technology &middot; Bangalore, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    &uarr; Top
+  </button>
+
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Manoj Vadiraj Y</title>
+  <meta name="description" content="Project showcase of Manoj Vadiraj Y — LinkedIn Automator (1st Prize, Ideaverse 2K25), Morse Code Translator Using IoT (3rd Prize), Prometheum Opus, AI for Defense &amp; Rural Development, MarketLens AI, GramSethu, and Property Comparison Website.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- Global Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">Manoj Vadiraj Y</a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="site-nav" aria-expanded="false">
+        Menu
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="biodata.html" class="nav-link">Bio-data</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-dropdown-btn" aria-expanded="false" aria-haspopup="true">
+              Portfolio <span class="nav-caret" aria-hidden="true">&#9662;</span>
+            </button>
+            <ul class="nav-dropdown-menu">
+              <li><a href="skills.html" class="nav-link">Skills</a></li>
+              <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+              <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+              <li><a href="clubs.html" class="nav-link">Clubs &amp; Activities</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="resume.html" class="btn btn-header">View Resume</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero" aria-labelledby="projects-page-heading">
+      <div class="container">
+        <span class="section-kicker">Project Showcase</span>
+        <h1 id="projects-page-heading">Projects &amp; Hackathons</h1>
+        <p class="page-hero-lead">
+          A collection of hackathon-winning prototypes and applied software systems across Automation, IoT, AI/ML, and Web Development.
+        </p>
+      </div>
+    </section>
+
+    <!-- Projects Showcase Grid with jQuery Filter -->
+    <section class="section" aria-labelledby="filter-section-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Filter by Domain</span>
+            <h2 id="filter-section-heading">All Projects (7)</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="ai">AI/ML</button>
+            <button type="button" class="filter-btn" data-filter="web">Web Development</button>
+            <button type="button" class="filter-btn" data-filter="iot">IoT</button>
+            <button type="button" class="filter-btn" data-filter="automation">Automation</button>
+            <button type="button" class="filter-btn" data-filter="fintech">Financial Technology</button>
+            <button type="button" class="filter-btn" data-filter="realestate">Real Estate</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card" data-categories="automation">
+            <div>
+              <p class="project-meta">Category: Automation &middot; Achievement: 1st Prize (Ideaverse 2K25)</p>
+              <h3 class="project-title">LinkedIn Automator &ndash; Ideaverse 2K25</h3>
+              <p class="project-desc">
+                Automated LinkedIn tasks to improve networking and job-search efficiency.
+              </p>
+              <div class="project-extra">
+                <p><strong>Technologies Involved:</strong> Python and Selenium</p>
+                <p><strong>Recognition:</strong> 1st Prize at Ideaverse 2K25</p>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="text-action-btn toggle-details-btn" aria-expanded="false">Show Details</button>
+              <a href="achievements.html">See Achievement &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-categories="iot">
+            <div>
+              <p class="project-meta">Category: IoT &middot; Achievement: 3rd Prize</p>
+              <h3 class="project-title">Morse Code Translator Using IoT</h3>
+              <p class="project-desc">
+                Developed a real-time Morse Code encoder using Arduino and sensors for communication in restricted environments.
+              </p>
+              <div class="project-extra">
+                <p><strong>Technologies Involved:</strong> Arduino and sensors</p>
+                <p><strong>Recognition:</strong> 3rd Prize</p>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="text-action-btn toggle-details-btn" aria-expanded="false">Show Details</button>
+              <a href="achievements.html">See Achievement &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" data-categories="ai web">
+            <div>
+              <p class="project-meta">Categories: AI/ML &amp; Web Development</p>
+              <h3 class="project-title">Prometheum Opus</h3>
+              <p class="project-desc">
+                An AI-powered social media intelligence platform that helps creators analyze content performance, manage publishing and improve growth through data-driven insights.
+              </p>
+              <div class="project-extra">
+                <p><strong>Domain:</strong> AI-powered social media intelligence, content performance analytics, and publishing management.</p>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="text-action-btn toggle-details-btn" aria-expanded="false">Show Details</button>
+              <a href="resume.html#projects">View on Resume &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card" data-categories="ai">
+            <div>
+              <p class="project-meta">Category: AI/ML</p>
+              <h3 class="project-title">AI for Defense &amp; Rural Development</h3>
+              <p class="project-desc">
+                AI-driven solutions focused on defense analytics and empowering rural workforce through job-matching and healthcare systems.
+              </p>
+              <div class="project-extra">
+                <p><strong>Domain:</strong> Defense analytics and rural empowerment via job-matching and healthcare systems.</p>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="text-action-btn toggle-details-btn" aria-expanded="false">Show Details</button>
+              <a href="resume.html#projects">View on Resume &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card" data-categories="fintech ai">
+            <div>
+              <p class="project-meta">Categories: Financial Technology &amp; AI/ML &middot; Stock Market Intelligence</p>
+              <h3 class="project-title">MarketLens AI</h3>
+              <p class="project-desc">
+                An independent India-first stock-market research and decision-support platform designed for NSE/BSE company research, structured market analytics, and evidence-backed investment evaluation.
+              </p>
+              <div class="project-extra">
+                <p><strong>Core Scope:</strong> NSE/BSE company research, side-by-side company comparison, Watchlist Intelligence Radar, contextual alerts, portfolio insights, and evidence-backed research workflows (focused on independent decision support rather than brokerage execution).</p>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="text-action-btn toggle-details-btn" aria-expanded="false">Show Details</button>
+              <a href="resume.html#projects">View on Resume &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card" data-categories="community">
+            <div>
+              <p class="project-meta">Project Entry &middot; Editable Description</p>
+              <h3 class="project-title">GramSethu</h3>
+              <p class="project-desc">
+                A community-oriented project entry in my portfolio. Detailed feature scope and technical specifications can be updated as verified documentation is added.
+              </p>
+              <div class="project-extra">
+                <p><strong>Status:</strong> Listed project entry awaiting verified implementation notes and technology stack documentation.</p>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="text-action-btn toggle-details-btn" aria-expanded="false">Show Details</button>
+              <a href="resume.html#projects">View on Resume &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 7 -->
+          <article class="project-card" data-categories="realestate web">
+            <div>
+              <p class="project-meta">Categories: Real Estate &amp; Web Development &middot; Status: In Development</p>
+              <h3 class="project-title">Property Comparison Website</h3>
+              <p class="project-desc">
+                A web-based property comparison platform currently in development to help users compare different properties, review structured property information, and evaluate options through a clear interface.
+              </p>
+              <div class="project-extra">
+                <p><strong>Status:</strong> In Development</p>
+                <p><strong>Planned Focus:</strong> Organized presentation of property details, clear side-by-side comparison views, and an accessible user interface for evaluating options.</p>
+              </div>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="text-action-btn toggle-details-btn" aria-expanded="false">Show Details</button>
+              <a href="resume.html#projects">View on Resume &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-filter-msg" id="empty-filter-msg">No projects match the selected filter.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Manoj Vadiraj Y</h3>
+          <p>Computer Science student at Bangalore Institute of Technology exploring Artificial Intelligence, Machine Learning, and Full Stack Development.</p>
+        </div>
+
+        <div>
+          <h4>Overview</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="biodata.html">Bio-data</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Portfolio</h4>
+          <ul class="footer-links">
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+            <li><a href="clubs.html">Clubs &amp; Activities</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:manojvadirajy@gmail.com">manojvadirajy@gmail.com</a></li>
+            <li><a href="tel:+917619591328">+91-7619591328</a></li>
+            <li>LinkedIn: Manoj Vadiraj Y</li>
+            <li>GitHub: <a href="https://github.com/manojvadirajy11" target="_blank" rel="noopener noreferrer">manojvadirajy11</a></li>
+            <li>Bangalore, India</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Manoj Vadiraj Y. All rights reserved.</p>
+        <p>Bangalore Institute of Technology &middot; Bangalore, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    &uarr; Top
+  </button>
+
+</body>
+</html>

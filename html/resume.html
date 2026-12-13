@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Manoj Vadiraj Y</title>
+  <meta name="description" content="Digital resume of Manoj Vadiraj Y — Computer Science student at Bangalore Institute of Technology covering education, technical skills, seven projects, hackathons, certifications, and clubs.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- Global Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">Manoj Vadiraj Y</a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="site-nav" aria-expanded="false">
+        Menu
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="biodata.html" class="nav-link">Bio-data</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-dropdown-btn" aria-expanded="false" aria-haspopup="true">
+              Portfolio <span class="nav-caret" aria-hidden="true">&#9662;</span>
+            </button>
+            <ul class="nav-dropdown-menu">
+              <li><a href="skills.html" class="nav-link">Skills</a></li>
+              <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+              <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+              <li><a href="clubs.html" class="nav-link">Clubs &amp; Activities</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-header print-resume-btn">Print / Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="document-page">
+    <div class="container">
+
+      <!-- Document Controls Toolbar (Hidden on Print) -->
+      <div class="document-toolbar no-print" role="region" aria-label="Resume Actions">
+        <p class="toolbar-note">Click Print / Save as PDF to open the print dialog and export an A4 PDF copy.</p>
+        <div class="toolbar-group">
+          <button type="button" class="btn btn-secondary btn-sm" id="expand-all-btn">Expand All</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="collapse-all-btn">Collapse All</button>
+          <button type="button" class="btn btn-accent btn-sm print-resume-btn" id="print-resume-btn">Print / Save as PDF</button>
+        </div>
+      </div>
+
+      <!-- Formal Resume Sheet -->
+      <article class="resume-sheet" aria-label="Digital Resume">
+
+        <!-- 1. Header & Contact Details -->
+        <header class="resume-header">
+          <div>
+            <h1 class="resume-name">Manoj Vadiraj Y</h1>
+            <p class="resume-tagline">Computer Science Student | Tech Enthusiast | AI/ML Explorer</p>
+            <p>Bangalore, India</p>
+          </div>
+          <ul class="resume-contact-list tabular-nums">
+            <li>Email: <a href="mailto:manojvadirajy@gmail.com">manojvadirajy@gmail.com</a></li>
+            <li>Phone: <a href="tel:+917619591328">+91-7619591328</a></li>
+            <li>LinkedIn: Manoj Vadiraj Y</li>
+            <li>GitHub: <a href="https://github.com/manojvadirajy11" target="_blank" rel="noopener noreferrer">https://github.com/manojvadirajy11</a></li>
+          </ul>
+        </header>
+
+        <!-- 2. Professional Summary -->
+        <section class="resume-section" id="summary">
+          <div class="resume-section-head">
+            <h2>Professional Summary</h2>
+            <button type="button" class="section-toggle" aria-expanded="true">Hide</button>
+          </div>
+          <div class="resume-section-body">
+            <p>
+              Computer Science student at Bangalore Institute of Technology, interested in building technology-driven solutions and exploring Artificial Intelligence, Machine Learning, and Full Stack Development. Enjoy solving problems, participating in hackathons, working on collaborative projects, and continuously learning new technologies.
+            </p>
+          </div>
+        </section>
+
+        <!-- 3. Education -->
+        <section class="resume-section" id="education">
+          <div class="resume-section-head">
+            <h2>Education</h2>
+            <button type="button" class="section-toggle" aria-expanded="true">Hide</button>
+          </div>
+          <div class="resume-section-body">
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Institution</th>
+                    <th scope="col">Degree &amp; Branch</th>
+                    <th scope="col">Duration</th>
+                    <th scope="col">CGPA</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Bangalore Institute of Technology, Bangalore</td>
+                    <td>Bachelor of Engineering &ndash; Computer Science</td>
+                    <td class="tabular-nums">September 2024 &ndash; Present</td>
+                    <td class="tabular-nums">9.71</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. Programming Languages & Technical Skills -->
+        <section class="resume-section" id="skills">
+          <div class="resume-section-head">
+            <h2>Technical Skills &amp; Programming Languages</h2>
+            <button type="button" class="section-toggle" aria-expanded="true">Hide</button>
+          </div>
+          <div class="resume-section-body">
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Category</th>
+                    <th scope="col">Skills &amp; Platforms</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Programming Languages</td>
+                    <td>Java, Python, C, C++</td>
+                  </tr>
+                  <tr>
+                    <td>Web Technologies</td>
+                    <td>HTML, CSS, JavaScript, React, Node.js, REST API Integration</td>
+                  </tr>
+                  <tr>
+                    <td>AI and Data</td>
+                    <td>Artificial Intelligence, Machine Learning, Deep Learning, Neural Networks</td>
+                  </tr>
+                  <tr>
+                    <td>Database</td>
+                    <td>MySQL</td>
+                  </tr>
+                  <tr>
+                    <td>Tools and Platforms</td>
+                    <td>Git, Linux (Ubuntu), Microsoft Office Suite</td>
+                  </tr>
+                  <tr>
+                    <td>Coding Platforms</td>
+                    <td>LeetCode, HackerRank, GeeksforGeeks</td>
+                  </tr>
+                  <tr>
+                    <td>Soft Skills</td>
+                    <td>Leadership, Teamwork, Creativity, Inquisitiveness, Event Anchoring</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. Hackathons & Awards -->
+        <section class="resume-section" id="awards">
+          <div class="resume-section-head">
+            <h2>Hackathons and Awards</h2>
+            <button type="button" class="section-toggle" aria-expanded="true">Hide</button>
+          </div>
+          <div class="resume-section-body">
+            <ul>
+              <li><strong>1st Prize &ndash; Ideaverse 2K25:</strong> Awarded for <em>LinkedIn Automator</em>, built using Python and Selenium to automate networking and job-search tasks.</li>
+              <li><strong>3rd Prize &ndash; IoT Innovation:</strong> Awarded for <em>Morse Code Translator Using IoT</em>, a real-time encoder developed using Arduino and sensors.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 6. Projects (All 7 Projects) -->
+        <section class="resume-section" id="projects">
+          <div class="resume-section-head">
+            <h2>Projects</h2>
+            <button type="button" class="section-toggle" aria-expanded="true">Hide</button>
+          </div>
+          <div class="resume-section-body">
+            <article class="resume-project-item">
+              <div class="resume-project-head">
+                <h3>LinkedIn Automator &ndash; Ideaverse 2K25</h3>
+                <span class="achievement-text">1st Prize &middot; Python &amp; Selenium</span>
+              </div>
+              <p>Automated LinkedIn tasks to improve networking and job-search efficiency.</p>
+            </article>
+
+            <article class="resume-project-item">
+              <div class="resume-project-head">
+                <h3>Morse Code Translator Using IoT</h3>
+                <span class="achievement-text">3rd Prize &middot; Arduino &amp; Sensors</span>
+              </div>
+              <p>Developed a real-time Morse Code encoder using Arduino and sensors for communication in restricted environments.</p>
+            </article>
+
+            <article class="resume-project-item">
+              <div class="resume-project-head">
+                <h3>Prometheum Opus</h3>
+                <span class="achievement-text">AI-Powered Social Media Intelligence</span>
+              </div>
+              <p>An AI-powered social media intelligence platform that helps creators analyze content performance, manage publishing and improve growth through data-driven insights.</p>
+            </article>
+
+            <article class="resume-project-item">
+              <div class="resume-project-head">
+                <h3>AI for Defense &amp; Rural Development</h3>
+                <span class="achievement-text">AI-Driven Solutions</span>
+              </div>
+              <p>AI-driven solutions focused on defense analytics and empowering rural workforce through job-matching and healthcare systems.</p>
+            </article>
+
+            <article class="resume-project-item">
+              <div class="resume-project-head">
+                <h3>MarketLens AI</h3>
+                <span class="achievement-text">Financial Technology / Stock Market Intelligence / AI</span>
+              </div>
+              <p>An independent India-first stock-market research and decision-support platform focused on NSE/BSE company research, stock market analytics, company comparison, Watchlist Intelligence Radar, contextual alerts, portfolio insights, and evidence-backed research.</p>
+            </article>
+
+            <article class="resume-project-item">
+              <div class="resume-project-head">
+                <h3>GramSethu</h3>
+                <span class="achievement-text">Project Entry (Documentation Pending)</span>
+              </div>
+              <p>A community-focused project entry. Description and technical details can be updated directly from verified project documentation.</p>
+            </article>
+
+            <article class="resume-project-item">
+              <div class="resume-project-head">
+                <h3>Property Comparison Website</h3>
+                <span class="achievement-text">In Development &middot; Real Estate Tech / Web</span>
+              </div>
+              <p>A web-based property comparison platform being developed to help users compare different properties and evaluate organized property information before making decisions.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- 7. Certifications & 8. Club Involvement -->
+        <section class="resume-section" id="certifications">
+          <div class="resume-section-head">
+            <h2>Certifications &amp; Club Involvement</h2>
+            <button type="button" class="section-toggle" aria-expanded="true">Hide</button>
+          </div>
+          <div class="resume-section-body">
+            <div class="resume-columns">
+              <div>
+                <h3>Certifications</h3>
+                <ul>
+                  <li>C, C++ and Python Programming &ndash; Udemy</li>
+                  <li>Data Structures and Algorithms &ndash; Udemy</li>
+                  <li>Full Stack Web Development &ndash; Udemy</li>
+                  <li>AI, ML and DL &ndash; Udemy</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3>Club Involvement</h3>
+                <ul>
+                  <li><strong>Technical Core Member &ndash; BIT Robolution Club:</strong> Involved in event coordination and website development.</li>
+                  <li><strong>Technical Core Member &ndash; OSCode Club:</strong> Active member contributing to technical community initiatives.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 9. Technical Interests -->
+        <section class="resume-section" id="interests">
+          <div class="resume-section-head">
+            <h2>Technical Interests</h2>
+            <button type="button" class="section-toggle" aria-expanded="true">Hide</button>
+          </div>
+          <div class="resume-section-body">
+            <ol>
+              <li>Competitive Programming (LeetCode, HackerRank, GeeksforGeeks)</li>
+              <li>Artificial Intelligence and Machine Learning</li>
+              <li>Full Stack Development</li>
+              <li>Technology Content Writing (Emerging Technologies, AI Ethics, Quantum Computing)</li>
+              <li>Community Activities, Event Organization and Anchoring</li>
+            </ol>
+          </div>
+        </section>
+
+      </article>
+    </div>
+  </main>
+
+  <!-- Global Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Manoj Vadiraj Y</h3>
+          <p>Computer Science student at Bangalore Institute of Technology exploring Artificial Intelligence, Machine Learning, and Full Stack Development.</p>
+        </div>
+
+        <div>
+          <h4>Overview</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="biodata.html">Bio-data</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Portfolio</h4>
+          <ul class="footer-links">
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+            <li><a href="clubs.html">Clubs &amp; Activities</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:manojvadirajy@gmail.com">manojvadirajy@gmail.com</a></li>
+            <li><a href="tel:+917619591328">+91-7619591328</a></li>
+            <li>LinkedIn: Manoj Vadiraj Y</li>
+            <li>GitHub: <a href="https://github.com/manojvadirajy11" target="_blank" rel="noopener noreferrer">manojvadirajy11</a></li>
+            <li>Bangalore, India</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Manoj Vadiraj Y. All rights reserved.</p>
+        <p>Bangalore Institute of Technology &middot; Bangalore, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    &uarr; Top
+  </button>
+
+</body>
+</html>
